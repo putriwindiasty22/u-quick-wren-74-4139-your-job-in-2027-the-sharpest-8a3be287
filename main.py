@@ -10,7 +10,7 @@ from pathlib import Path
 
 LINE = (
     "By 2027, the bounty hunter will be an agent, the judge will be an agent, "
-    "and the human's only job will be paying the $2 prize."
+    "and the human's only job will be footing the $2 prize bill."
 )
 
 OUTPUT = Path("/output/entry.txt")
